@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Appointments</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Appointments</h1>
+        <div id="user-section" class="card">
+            <h2>User Dashboard</h2>
+            <button class="logout-btn" id="userLogout">Logout</button>
+            <h3>Book Appointment</h3>
+            <label for="patientName">Patient Name</label>
+            <input type="text" id="patientName">
+            <label for="doctor">Doctor</label>
+            <select id="doctor">
+                <option value="Select Doctor">Select Doctor</option>
+                <option value="Dr. Smith Cardiologist">Dr. Smith Cardiologist</option>
+                <option value="Dr. John Dentist">Dr. John Dentist</option>
+                <option value="Dr. Priya Pediatrician">Dr. Priya Pediatrician</option>
+            </select>
+            <label for="date">Select Date</label>
+            <input type="date" id="date">
+            <label for="slot">Select Time Slot</label>
+            <select id="slot">
+                <option value="Select Slot">Select Slot</option>
+                <option value="10:00 - 10:30 AM">10:00 - 10:30 AM</option>
+                <option value="10:30 - 11:00 AM">10:30 - 11:00 AM</option>
+                <option value="11:00 - 11:30 AM">11:00 - 11:30 AM</option>
+                <option value="11:30 - 12:00 PM">11:30 - 12:00 PM</option>
+                <option value="12:00 - 12:30 PM">12:00 - 12:30 PM</option>
+                <option value="12:30 - 1:00 PM">12:30 - 1:00 PM</option>
+            </select>
+            <button id="bookBtn">Book Appointment</button>
+            <div id="bookingMsg" class="info"></div>
+            <h3>My Appointments</h3>
+            <table id="userTable">
+                <thead>
+                    <tr>
+                        <th>Doctor</th>
+                        <th>Date</th>
+                        <th>Slot</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
